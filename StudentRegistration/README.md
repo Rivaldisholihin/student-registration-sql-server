@@ -19,3 +19,5 @@ Project ini berisi kode lengkap dari **Hands-On Lab 1** (Database SQL Server) da
    - Jika nama instance SQL Server Anda bukan `.\SQLEXPRESS`, ubah nilai `Server=...` pada `StudentRegistration/Repositories/StudentRepository.cs`.
    - Visual Studio akan otomatis me-restore paket NuGet `Microsoft.Data.SqlClient` saat build.
    - Tekan **F5** untuk menjalankan aplikasi.
+
+<img width="1919" height="1079" alt="Screenshot 2026-12-13 123854" src="https://github.com/user-attachments/assets/41e7b01e-250b-4e03-affd-acf51d8770a4" />
